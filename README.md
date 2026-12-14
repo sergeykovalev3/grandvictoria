@@ -1,5 +1,7 @@
 # Grand Victoria 
 
+<p align="center">Built by <a href="https://skovalev.com">Sergey Kovalev</a></p>
+
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-brightgreen)](https://sergeykovalev3.github.io/grandvictoria/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
